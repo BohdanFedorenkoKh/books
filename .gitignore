@@ -1,0 +1,27 @@
+# Виртуальное окружение
+venv/
+.venv/
+
+# Файлы Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Настройки IDE
+.idea/
+.vscode/
+
+# Файлы окружения
+.env
+*.env
+
+# Логи
+*.log
+
+# SQLite база
+db.sqlite3
+
+# Миграции (опционально, иногда оставляют)
+*/migrations/__pycache__/
+
